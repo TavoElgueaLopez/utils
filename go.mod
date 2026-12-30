@@ -30,3 +30,5 @@ require (
 	google.golang.org/appengine v1.6.7 // indirect
 	google.golang.org/protobuf v1.31.0 // indirect
 )
+
+replace golang.org/x/crypto v0.13.0 => patch.socket.dev/gopatch/b05795a2-e7aa-4177-9476-d168b864e029 v0.13.0-socketpatch.1
